@@ -226,6 +226,10 @@ alias httpdump="sudo tcpdump -i en1 -n -s 0 -w - | grep -a -o -E \"Host\: .*|GET
 alias pyenvc="python3 -m venv .venv; source ./.venv/bin/activate; python -m pip install --upgrade pip setuptools wheel"
 alias pyenva="source ./.venv/bin/activate"
 
+# Claude
+alias claude-personal='CLAUDE_CONFIG_DIR="$HOME/Library/Application Support/Claude-Personal/claude-config" claude'
+alias claude-tms='CLAUDE_CONFIG_DIR="$HOME/Library/Application Support/Claude-TMS/claude-config" claude'
+
 ##############################
 {{ else if eq .chezmoi.os "linux" }}
 
