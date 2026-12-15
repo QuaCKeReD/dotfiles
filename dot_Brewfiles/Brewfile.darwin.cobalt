@@ -2,6 +2,8 @@
 # For any machine matching the hostname
 
 # 'brew install'
+brew "grafana/grafana/alloy"
+brew "gcx"
 brew "minikube"
 
 # 'brew install --cask'
@@ -11,7 +13,6 @@ cask "microsoft-teams"
 cask "onecast"
 cask "powershell@preview"
 cask "thaw"
-
 
 # 'mas install'
 # mas "Controlly", id: 1548544614

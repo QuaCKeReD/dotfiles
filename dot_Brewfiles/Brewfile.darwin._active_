@@ -4,14 +4,9 @@
 # 'brew tap'
 tap "danielfoehrkn/switch"
 tap "homebrew/autoupdate"
-tap "jandedobbeleer/oh-my-posh"
-tap "mas-cli/tap"
-tap "nextdns/tap"
-tap "darrylmorley/whatcable"
 
 tap "grafana/grafana"
 #tap "calyptia/tap"
-tap "hashicorp/tap"
 
 # 'brew install'
 brew "ansible"
@@ -33,18 +28,18 @@ brew "jq"
 brew "k9s"
 brew "kopia"
 brew "kubernetes-cli"
-brew "mas-cli/tap/mas"
+brew "mas"
 brew "mc"
 brew "mist-cli"
 brew "nextdns"
 brew "node"
-brew "jandedobbeleer/oh-my-posh/oh-my-posh"
+brew "oh-my-posh"
 brew "perl"
 brew "php"
 brew "pipenv"
 brew "python"
 brew "qemu"
-brew "hashicorp/tap/terraform"
+brew "terraform-ls"
 brew "virtualenv"
 
 # 'brew install --cask'

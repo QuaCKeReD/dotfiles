@@ -5,7 +5,6 @@
 tap "homebrew/autoupdate"
 #tap "homebrew/cask-fonts"
 tap "homebrew/core"
-tap "jandedobbeleer/oh-my-posh"
 
 # 'brew install'
 brew "chezmoi"
@@ -16,7 +15,7 @@ brew "findutils"
 brew "fzf"
 brew "git-lfs"
 brew "htop"
-brew "jandedobbeleer/oh-my-posh/oh-my-posh"
+brew "oh-my-posh"
 brew "java"
 brew "jenv"
 brew "jq"
