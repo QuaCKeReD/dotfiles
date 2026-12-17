@@ -2,6 +2,7 @@
 # For any machine in general use
 
 # 'brew tap'
+tap "boringbar/chest"
 tap "danielfoehrkn/switch"
 tap "homebrew/autoupdate"
 
@@ -46,6 +47,7 @@ brew "virtualenv"
 cask "balenaetcher"
 cask "bookmacster"
 cask "bunch"
+cask "chest"
 cask "claude"
 cask "claude-code"
 cask "codekit"
