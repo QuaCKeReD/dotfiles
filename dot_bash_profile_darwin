@@ -53,6 +53,9 @@ test -e "$(which oh-my-posh)" && eval "$(oh-my-posh init bash --config ~/.local/
 # Angular
 test -e "$(which ng)" && source <(ng completion script)
 
+# Github CLI
+test -e "/Users/mark/.config/op/plugins.sh" && source ~/.config/op/plugins.sh
+
 ##############################
 # BASH Completion
 ##############################
